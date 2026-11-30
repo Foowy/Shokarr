@@ -9,7 +9,7 @@
 
 A [ShokoServer](https://github.com/ShokoAnime/ShokoServer) plugin that scans your anime collection for missing episodes and bridges them to [Sonarr](https://sonarr.tv/) for automated download - with a related-series discovery feed and a [Radarr](https://radarr.video/) bolt-on for movie-type suggestions.
 
-> **Targets Shoko 6.0 pre-releases.** Shokarr is built against pre-release versions of `Shoko.Abstractions` 6.0, and ShokoServer 6.0 itself is only available as daily/dev builds so far. Shoko's plugin API can still change between those builds, so a Shoko update may break Shokarr until a matching Shokarr release ships. It does not run on ShokoServer 5.x.
+> **Requires Shoko Server 6.0.0 or later.** Shokarr is built against the stable `Shoko.Abstractions` 6.0.0 package and runs on the ShokoServer 6.0 release. It does not run on ShokoServer 5.x.
 
 ## ELI5
 
