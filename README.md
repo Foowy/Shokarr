@@ -5,8 +5,6 @@
 [![CI](https://github.com/Foowy/Shokarr/actions/workflows/ci.yml/badge.svg)](https://github.com/Foowy/Shokarr/actions/workflows/ci.yml)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
-> **Renamed to Shokarr.** Existing installs upgrade in place: the plugin ID and stored settings are unchanged, and the old GitHub URLs redirect. The plugin folder and DLL are now `Shokarr`, so remove any old `plugins/ShokoArr/` or `plugins/ShokoSonarr/` folder when installing manually. The API routes and dashboard URL now use `Shokarr` (`/api/v1/Shokarr/*`, `/api/plugin/Shokarr/dashboard`), and the plugin's data moves from `plugins/shoko_arr/` (or `plugins/shoko_sonarr/`) to `plugins/shokarr_data/` automatically on first start.
-
 A [ShokoServer](https://github.com/ShokoAnime/ShokoServer) plugin that scans your anime collection for missing episodes and bridges them to [Sonarr](https://sonarr.tv/) for automated download - with a related-series discovery feed and a [Radarr](https://radarr.video/) bolt-on for movie-type suggestions.
 
 > **Requires Shoko Server 6.0.0 or later.** Shokarr is built against the stable `Shoko.Abstractions` 6.0.0 package and runs on the ShokoServer 6.0 release. It does not run on ShokoServer 5.x.
